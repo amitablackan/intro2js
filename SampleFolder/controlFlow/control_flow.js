@@ -50,3 +50,24 @@ let authenticationStatus = isAuthenticated ? "Authenticated" : "Not authenticate
 
 console.log("Authentication Status:", authenticationStatus);
 
+let person = "enrolledMember";
+
+switch (person) {
+    case "employee":
+        message = "Authorize to Dietary Services";
+        break;
+    case "enrolledMember":
+        message = "Authorize to Dietary Services & one to one interaction with dietician.";
+        break;
+    case "subscriber":
+        message = "Authorized to have partial access to facilitate Dietary Services only.";
+        break;
+    case "nonSubscriber":
+        message = "Need to enroll or at least subscribe first to avail this facility.";
+        break;         
+    default:
+        message = "Unknown";
+}
+
+console.log("Eligibity:", message);
+
